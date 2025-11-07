@@ -1,13 +1,14 @@
-package space.iaworkspaceproject;
+package com.iaworkspace;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class IaworkspaceprojectApplication {
+public class IAWorkspace {
 
 	public static void main(String[] args) {
-		SpringApplication.run(IaworkspaceprojectApplication.class, args);
+
+		SpringApplication.run(IAWorkspace.class, args);
 	}
 
 }

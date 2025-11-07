@@ -9,9 +9,9 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>space</groupId>
-	<artifactId>iaworkspaceproject</artifactId>
+	<artifactId>iaworkspace</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>iaworkspaceproject</name>
+	<name>iaworkspace</name>
 	<description>backend iaworkspace</description>
 	<url/>
 	<licenses>
