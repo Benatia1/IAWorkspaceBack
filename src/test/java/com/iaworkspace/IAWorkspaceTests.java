@@ -1,10 +1,10 @@
-package space.iaworkspaceproject;
+package com.iaworkspace;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class IaworkspaceprojectApplicationTests {
+class IAWorkspaceTests {
 
 	@Test
 	void contextLoads() {
